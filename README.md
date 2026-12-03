@@ -5,6 +5,11 @@ Modèle Random Forest et tableau de bord Power BI (CRISP-DM).
 - `KaggleV2-NOVv2-2026.csv` : base de données ressource 
 -  `medical_no_show_nettoyé.csv `: données nettoyées
 -  `appointments_risk_predict.csv`;resultat de prediction
-- `analyse_appo_medical` : tableau de bord
-- 
+- `analyse_appo_medical.pbit` : tableau de bord
+# Reproduire
+1. pip install pandas scikit-learn
+2. Exécuter le notebook
+3. Ouvrir le .pbix dans Power BI Desktop
+#capture de tableau de bord
+ 
 
