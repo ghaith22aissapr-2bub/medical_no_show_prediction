@@ -10,6 +10,6 @@ Modèle Random Forest et tableau de bord Power BI (CRISP-DM).
 1. pip install pandas scikit-learn
 2. Exécuter le notebook
 3. Ouvrir le .pbix dans Power BI Desktop
-#capture de tableau de bord
- 
-
+# capture de tableau de bord
+`DASHBOED_PAGE1.png`: Analyse des absences aux rendez-vous
+`DASHBOED_PAGE2.png`:Risque de no-show par jour
